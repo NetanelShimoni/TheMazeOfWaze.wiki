@@ -20,7 +20,7 @@ file:
 add edge: connect between to vertex in the graph.
 remove edge: remove edge between vertex in the graph
 
-##Algorithms class
+## Algorithms class
 * calculate the shortest path between 2 vertex.
 * get directions of the shortest path between 2 vertex.
 * check if the graph is connected(you can reach from any vertex in the graph to any vertex
