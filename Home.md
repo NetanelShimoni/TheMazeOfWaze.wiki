@@ -1,4 +1,4 @@
-![](https://www.wikiwand.com/en/K-vertex-connected_graph)Welcome to the OPP_EX2 wiki!
+![](https://infocurse.com/wp-content/uploads/2015/12/Waze.jpg)
 # itroudction
 the main purpose of the project is to 
 * create directed weighted graph
