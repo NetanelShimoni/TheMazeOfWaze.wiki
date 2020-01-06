@@ -27,6 +27,3 @@ remove edge: remove edge between vertex in the graph
 * Tsp:check if there is target between targets of Nodes and get the direction between them
 
 
-![](file:///C:/Users/orlah/OneDrive/%D7%A9%D7%95%D7%9C%D7%97%D7%9F%20%D7%94%D7%A2%D7%91%D7%95%D7%93%D7%94/currentphoto.png)
-
-
